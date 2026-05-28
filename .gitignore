@@ -1,0 +1,8 @@
+build/
+devel/
+install/
+*.o
+*.pyc
+__pycache__/
+*.zip
+LivoxViewer2*
